@@ -1,8 +1,1 @@
-{
-  "commands": [
-    {
-      "row": 1,
-      "col": 1
-    }
-  ]
-}
+{ "commands": [ { "row": 1, "col": 1 } ] }
